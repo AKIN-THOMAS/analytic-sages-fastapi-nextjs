@@ -31,75 +31,20 @@ export default function FastAPIConnector() {
   const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000"
 
   const handleApiCall = async (endpoint: string, options: RequestInit = {}) => {
-    setLoading(true)
-    setError(null)
-    setSuccess(null)
-
-    try {
-      const response = await fetch(`${API_BASE_URL}${endpoint}`, {
-        headers: {
-          "Content-Type": "application/json",
-          ...options.headers,
-        },
-        ...options,
-      })
-
-      if (!response.ok) {
-        throw new Error(`HTTP error! status: ${response.status}`)
-      }
-
-      const data: ApiResponse = await response.json()
-      return data
-    } catch (err) {
-      const errorMessage = err instanceof Error ? err.message : "An unknown error occurred"
-      setError(errorMessage)
-      throw err
-    } finally {
-      setLoading(false)
-    }
+   //write a generic function to handle API calls
+      
   }
 
   const fetchUsers = async () => {
-    try {
-      const data = await handleApiCall("/users")
-      if (data.users) {
-        setUsers(data.users)
-        setSuccess("Users fetched successfully!")
-      }
-    } catch (err) {
-      console.error("Failed to fetch users:", err)
-    }
+   //write function to fetch users via GET request
   }
 
   const createUser = async () => {
-    if (!newUser.name || !newUser.email) {
-      setError("Please fill in both name and email")
-      return
-    }
-
-    try {
-      const data = await handleApiCall("/users", {
-        method: "POST",
-        body: JSON.stringify(newUser),
-      })
-
-      if (data.user) {
-        setUsers((prev) => [...prev, data.user!])
-        setNewUser({ name: "", email: "" })
-        setSuccess("User created successfully!")
-      }
-    } catch (err) {
-      console.error("Failed to create user:", err)
-    }
+   //write function to create a new user via POST request
   }
 
   const testConnection = async () => {
-    try {
-      const data = await handleApiCall("/health")
-      setSuccess(data.message || "Connection successful!")
-    } catch (err) {
-      console.error("Connection test failed:", err)
-    }
+    // write function to test connection to the backend
   }
 
   return (
