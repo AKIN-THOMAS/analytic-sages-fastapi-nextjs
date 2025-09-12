@@ -16,15 +16,19 @@ cd backend
 
 pip install -r requirements.txt
 python -m uvicorn main:app --reload
+```
 
+### 2. Frontend (Next(TypeScript))
+```bash
 cd frontend
 npm install
 # Add .env.local with:
 # NEXT_PUBLIC_API_URL=http://127.0.0.1:8000
 npm run dev
-
+```
 
 # Work with branches
+```bash
 git checkout starter    # for workshop / student use
 git checkout final      # to view the finished product
 git checkout main       # canonical repo
