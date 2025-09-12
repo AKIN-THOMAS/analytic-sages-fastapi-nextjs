@@ -15,14 +15,19 @@ This branch contains the finished, working example that demonstrates:
 
 ## Run locally (final)
 
-### Backend
+### 1. Backend (FastAPI)
 ```bash
 cd backend
+
 pip install -r requirements.txt
 python -m uvicorn main:app --reload
+```
 
+### 2. Frontend (Next(TypeScript))
+```bash
 cd frontend
 npm install
-# Create .env.local with:
+# Add .env.local with:
 # NEXT_PUBLIC_API_URL=http://127.0.0.1:8000
 npm run dev
+```
