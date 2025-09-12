@@ -6,7 +6,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'FastAPI and NextJS',
-  description: 'Analytuc Sages Workshop Project - FastAPI and NextJS Integration',
+  description: 'Analytic Sages Workshop Project - FastAPI and NextJS Integration',
   generator: 'v0.app',
 }
 

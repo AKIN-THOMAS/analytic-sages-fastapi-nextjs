@@ -5,7 +5,6 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
-import { Textarea } from "@/components/ui/textarea"
 import { Alert, AlertDescription } from "@/components/ui/alert"
 import { Loader2, Server, Plus, RefreshCw } from "lucide-react"
 
@@ -213,44 +212,6 @@ export default function FastAPIConnector() {
           </CardContent>
         </Card>
 
-        {/* API Documentation
-        <Card>
-          <CardHeader>
-            <CardTitle>Expected FastAPI Endpoints</CardTitle>
-            <CardDescription>Your FastAPI backend should implement these endpoints:</CardDescription>
-          </CardHeader>
-          <CardContent>
-            <Textarea
-              readOnly
-              value={`# FastAPI Backend Example
-
-@app.get("/health")
-async def health_check():
-    return {"message": "FastAPI backend is running!"}
-
-@app.get("/users")
-async def get_users():
-    return {"users": [{"id": 1, "name": "John Doe", "email": "john@example.com"}]}
-
-@app.post("/users")
-async def create_user(user: UserCreate):
-    # Create user logic here
-    return {"user": {"id": 2, "name": user.name, "email": user.email}}
-
-# Don't forget to add CORS middleware:
-from fastapi.middleware.cors import CORSMiddleware
-
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)`}
-              className="font-mono text-sm h-64"
-            />
-          </CardContent>
-        </Card> */}
       </div>
     </div>
   )
