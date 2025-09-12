@@ -14,6 +14,7 @@ This branch contains the finished, working example that demonstrates:
 - A Next.js frontend (App Router) that consumes those endpoints and a polished UI.
 
 ## Run locally (final)
+> Run backend and frontend locally for testing
 
 ### 1. Backend (FastAPI)
 ```bash
